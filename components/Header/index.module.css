@@ -1,0 +1,43 @@
+
+.header{
+    background: #CF32C1;
+    position: fixed;
+    top: 0;
+    right: 0;
+    left: 0;
+    z-index: 1000;
+    padding: 15px 35px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+
+.logo {
+    color: #fff;
+    font-size: 26px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing:  .5px;
+}
+
+
+.cart svg {
+    color: #fff;
+    font-size: 35px;
+    cursor: pointer;
+
+    &:hover {
+        color: #ffc5fa;
+    }
+}
+
+
+.cart p {
+    position: absolute;
+    top: 5px;
+    right: 16px;
+    color: #fff;
+    font-weight: bold;
+}

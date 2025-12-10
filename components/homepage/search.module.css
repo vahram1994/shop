@@ -1,0 +1,23 @@
+.search {
+    margin-top: 90px;
+    text-align: center;
+
+}
+
+
+.search input{
+    font-size: 22px;
+    width: 600px;
+    padding: 5px 10px;
+    border: 1px solid #cf32c1;
+    outline-color: #cf32c1;
+    
+    &::placeholder{
+        
+    }
+
+    &::-webkit-search-cancel-button{
+        cursor: pointer;
+
+    }
+}

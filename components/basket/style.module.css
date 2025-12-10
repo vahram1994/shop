@@ -1,0 +1,47 @@
+ 
+ .basket{
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    right: 0;
+    z-index: 1001;
+    width: 300px;
+    padding: 20px;
+    background: #fff;
+    box-shadow: -5px 0 10px rgba(0, 0, 0, 0.475);
+    transition: transform 0.3s ease-in-out;
+    transform: translateX(120%);
+ }
+
+ .active {
+   transform: translateX(0);
+ }
+
+
+
+
+ .head{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 2px solid #c7c3c3;
+    padding-bottom: 8px;
+ }
+
+
+ 
+
+
+ .head h2 {
+    font-family: 'Helv';
+ }
+
+
+ 
+
+ .head svg{
+
+    font-size: 20px;
+    cursor: pointer;
+
+ }
